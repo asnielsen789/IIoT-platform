@@ -21,6 +21,8 @@
       with Microsoft Entra ID, so no hub-level shared access key is involved.
     -->
     <PackageReference Include="Microsoft.Azure.Devices" Version="1.41.1" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.15" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.15" />
   </ItemGroup>
 
 </Project>
