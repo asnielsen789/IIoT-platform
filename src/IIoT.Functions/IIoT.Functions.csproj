@@ -15,7 +15,7 @@
       Azure.Core to 1.61.0. Without this, restore resolves 1.49.0. Raising it is a change of its own:
       1.62.0 and 1.63.0 list breaking changes in the credential types.
     -->
-    <PackageReference Include="Azure.Core" Version="1.64.0" />
+    <PackageReference Include="Azure.Core" Version="1.65.0" />
     <!--
       Referenced directly to lift it above the 5.11.5 that the Event Hubs worker extension pulls
       in. On 5.11.5, EventData.EnqueuedTime casts the enqueued-time annotation to DateTimeOffset,
@@ -39,7 +39,7 @@
       writes after the function has returned cannot. The queue extension below brings 12.21.0;
       referenced directly because the code uses it.
     -->
-    <PackageReference Include="Azure.Storage.Queues" Version="12.28.1" />
+    <PackageReference Include="Azure.Storage.Queues" Version="12.28.2" />
     <!--
       Held on 2.x deliberately. Application Insights 3.x is a breaking rewrite that removed types,
       such as ITelemetryInitializer, which Microsoft.Azure.Functions.Worker.ApplicationInsights
@@ -56,8 +56,8 @@
       host extension to the project Azure.Functions.Sdk generates under obj/azure_functions/, which
       no SBOM and no Dependabot run sees (https://github.com/asnielsen789/IIoT-platform/issues/35).
     -->
-    <PackageReference Include="Microsoft.Azure.Functions.Worker.Extensions.Storage.Queues" Version="5.5.5" />
-    <PackageReference Include="Microsoft.Extensions.Http.Resilience" Version="10.11.0" />
+    <PackageReference Include="Microsoft.Azure.Functions.Worker.Extensions.Storage.Queues" Version="5.5.6" />
+    <PackageReference Include="Microsoft.Extensions.Http.Resilience" Version="10.11.1" />
   </ItemGroup>
 
   <ItemGroup>
