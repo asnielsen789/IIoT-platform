@@ -17,6 +17,13 @@
     <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.14" />
     <!-- The dashboard's sign-in (GatewayMock:Dashboard). Not part of the shared framework. -->
     <PackageReference Include="Microsoft.AspNetCore.Authentication.OpenIdConnect" Version="10.0.14" />
+    <!--
+      Lifted past GHSA-jhxf-6qff-p2jg (CVE-2026-128145, high): both authentication packages above
+      reach it through Microsoft.IdentityModel.Tokens, which asks for 10.0.2 (8.19.2, and still in
+      8.25.0). NuGet Audit fails every restore on it. The integration tests get it through their
+      reference to this project. Can go once IdentityModel itself depends on 10.0.16 or later.
+    -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
   </ItemGroup>
 
   <ItemGroup>
